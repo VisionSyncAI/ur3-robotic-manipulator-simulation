@@ -1,0 +1,17 @@
+# Dependências Python do projeto UR3 / CoppeliaSim
+#
+# Estado atual:
+# - A aplicação usa apenas módulos da biblioteca padrão do Python.
+# - sim.py e simConst.py são wrappers locais da Legacy Remote API.
+# - remoteApi.dll é uma dependência nativa do Windows e não é instalada via pip.
+#
+# Portanto, não há pacotes externos obrigatórios neste momento.
+#
+# Ambiente recomendado:
+# Python 3.10 a 3.11 (validar compatibilidade com a versão da Legacy Remote API).
+#
+# Para instalar dependências futuras:
+#   python -m pip install -r requirements.txt
+#
+# Dependências de desenvolvimento/testes poderão ser adicionadas em
+# requirements-dev.txt quando os testes automatizados forem implementados.

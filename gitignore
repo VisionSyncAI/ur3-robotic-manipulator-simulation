@@ -1,0 +1,79 @@
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+.eggs/
+*.egg
+*.egg-info/
+wheels/
+
+# ============================================================
+# Ambientes virtuais e gerenciadores de pacotes
+# ============================================================
+.venv/
+venv/
+env/
+ENV/
+.python-version
+pip-wheel-metadata/
+
+# ============================================================
+# Variáveis de ambiente e segredos
+# ============================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# ============================================================
+# Logs, temporários e arquivos gerados
+# ============================================================
+*.log
+logs/
+tmp/
+temp/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ============================================================
+# Editores e IDEs
+# ============================================================
+.vscode/
+.idea/
+*.code-workspace
+.spyproject/
+.spyproject/
+.ropeproject/
+
+# ============================================================
+# Sistema operacional
+# ============================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ============================================================
+# CoppeliaSim - arquivos temporários e backups
+# Manter arquivos de cena .ttt versionados quando fizerem
+# parte do projeto. Não ignorar cenas automaticamente.
+# ============================================================
+*.ttt~
+*.sim~
+*.bak
+*.backup
